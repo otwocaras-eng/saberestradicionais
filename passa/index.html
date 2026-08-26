@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saberes Tradicionais e Sustentabilidade | Povos Indígenas e Meio Ambiente</title>
+  <meta name="description" content="Conheça os saberes tradicionais dos povos indígenas, sua relação com a natureza, sustentabilidade, biodiversidade, territórios e preservação ambiental.">
+  <meta name="keywords" content="saberes tradicionais, povos indigenas, sustentabilidade, biodiversidade, meio ambiente, territorios indigenas, IBGE, FUNAI, MapBiomas">
+  <meta name="author" content="Plataforma Educativa Saberes Tradicionais">
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saberesesustentabilidade.org/">
+  <meta property="og:title" content="Saberes Tradicionais e Sustentabilidade | Povos Indígenas e Meio Ambiente">
+  <meta property="og:description" content="Conhecimento ancestral, territórios vivos e dados oficiais sobre sustentabilidade e biodiversidade no Brasil.">
+  <meta property="og:image" content="assets/images/hero_rainforest.jpg">
+
+  <!-- Icones e Fontes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Leaflet CSS (Mapa Interativo) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+
+  <!-- Estilos Customizados -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Link para leitores de tela -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Barra de Progresso no Topo -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ==========================================
+       HEADER FIXO E NAVEGAÇÃO
+       ========================================== -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#inicio" class="brand-logo" aria-label="Página inicial Saberes Tradicionais">
+        <i class="fas fa-leaf" aria-hidden="true"></i>
+        <span>Saberes & Sustentabilidade</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active">Início</a></li>
+          <li><a href="#povos-indigenas" class="nav-link">Povos Indígenas</a></li>
+          <li><a href="#saberes-tradicionais" class="nav-link">Saberes Tradicionais</a></li>
+          <li><a href="#sustentabilidade" class="nav-link">Sustentabilidade</a></li>
+          <li><a href="#meio-ambiente" class="nav-link">Meio Ambiente</a></li>
+          <li><a href="#dados-graficos" class="nav-link">Dados e Gráficos</a></li>
+          <li><a href="#como-ajudar" class="nav-link">Como Ajudar</a></li>
+          <li><a href="#fontes" class="nav-link">Fontes</a></li>
+        </ul>
+      </nav>
+
+      <!-- Toolbar de Acessibilidade -->
+      <div class="accessibility-bar" aria-label="Ferramentas de acessibilidade">
+        <button id="btn-font-decrease" class="btn-acc" title="Diminuir texto" aria-label="Diminuir tamanho do texto">A-</button>
+        <button id="btn-font-reset" class="btn-acc" title="Tamanho normal" aria-label="Restaurar tamanho do texto">A</button>
+        <button id="btn-font-increase" class="btn-acc" title="Aumentar texto" aria-label="Aumentar tamanho do texto">A+</button>
+        <button id="btn-theme-toggle" class="btn-acc" title="Alternar tema escuro" aria-label="Alternar tema escuro/claro"><i class="fas fa-moon" aria-hidden="true"></i></button>
+        <button id="btn-contrast-toggle" class="btn-acc" title="Alto contraste" aria-label="Alternar alto contraste"><i class="fas fa-adjust" aria-hidden="true"></i></button>
+      </div>
+
+      <button id="mobile-nav-toggle" class="mobile-nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu de navegação">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       CONTEÚDO PRINCIPAL
+       ========================================== -->
+  <main id="conteudo-principal">
+
+    <!-- SEÇÃO 4: HERO / PÁGINA INICIAL -->
+    <section id="inicio" class="hero-section">
+      <div class="section-container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <i class="fas fa-seedling" aria-hidden="true"></i> Plataforma Educativa e de Conscientização
+            </div>
+            <h1 class="hero-title">Saberes Tradicionais e Sustentabilidade</h1>
+            <p class="hero-subtitle">Conhecimentos ancestrais, territórios vivos e caminhos para um futuro mais sustentável.</p>
+            <p class="hero-text">
+              Os povos indígenas possuem conhecimentos construídos ao longo de muitas gerações sobre os territórios, os ciclos naturais, a botânica, a fauna, a conservação das águas e o manejo responsável dos recursos naturais. Estes saberes continuam vivos e desempenham papel estratégico nos debates atuais sobre preservação e clima.
+            </p>
+            <div class="hero-actions">
+              <a href="#saberes-tradicionais" class="btn-primary">
+                <span>Explorar os saberes</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#dados-graficos" class="btn-secondary">
+                <span>Ver dados e gráficos</span> <i class="fas fa-chart-bar" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-image-card">
+            <img src="assets/images/hero_indigenous_leader.jpg" alt="Liderança indígena observando o território florestal às margens de um rio ao entardecer" loading="eager">
+            <div class="image-caption-overlay">
+              <p>Liderança comunitária em território tradicional</p>
+              <span>Fotografia documental | Protagonismo, território e conservação ambiental.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5: QUEM SÃO OS POVOS INDÍGENAS? -->
+    <section id="povos-indigenas">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Diversidade Cultural</span>
+          <h2 class="section-title">Povos indígenas: diversidade que precisa ser reconhecida</h2>
+          <p class="section-description">
+            Não existe uma única cultura indígena no Brasil. Os povos indígenas formam um conjunto heterogêneo de sociedades contemporâneas, com diferentes línguas, tradições, memórias, cosmologias e modos de vida adaptados a diversos ecossistemas.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card-info">
+            <div class="card-icon-wrapper">
+              <i class="fas fa-users-rays" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Diversidade Cultural</h3>
+            <p class="card-text">
+              São mais de 305 povos indígenas distintos no Brasil, cada um com formas próprias de organização social, expressões artísticas e tradições comunitárias.
+            </p>
+          </article>
+
+          <article class="card-info">
+            <div class="card-icon-wrapper">
+              <i class="fas fa-comments" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Diversidade Linguística</h3>
+            <p class="card-text">
+              Falam-se cerca de 274 línguas indígenas vivas no país, pertencentes a grandes troncos como Tupi e Macro-Jê, além de diversas famílias e línguas isoladas.
+            </p>
+          </article>
+
+          <article class="card-info">
+            <div class="card-icon-wrapper">
+              <i class="fas fa-map-location-dot" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Territórios Vivos</h3>
+            <p class="card-text">
+              Os territórios possuem significado cultural, social, ambiental e espiritual profundo, sendo fundamentais para a reprodução física e cultural dos povos.
+            </p>
+          </article>
+
+          <article class="card-info">
+            <div class="card-icon-wrapper">
+              <i class="fas fa-book-open-reader" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Conhecimento Vivo</h3>
+            <p class="card-text">
+              Os saberes tradicionais continuam sendo dinamicamente transmitidos entre gerações e aplicados na gestão sustentável dos ambientes.
+            </p>
+          </article>
+        </div>
+
+        <!-- Fotografia Integrada da Seção -->
+        <div style="margin-top: 48px; border-radius: var(--radius-lg); overflow: hidden; position: relative;">
+          <img src="assets/images/indigenous_diversity.jpg" alt="Jovens estudantes indígenas reunidos em ambiente de aprendizado ao ar livre dialogando com tablet e cadernos" loading="lazy" style="width: 100%; height: 380px; object-fit: cover;">
+          <div class="image-caption-overlay">
+            <p>Jovens indígenas na universidade e na gestão comunitária</p>
+            <span>Fotografia documental | Povos indígenas como sociedades contemporâneas, produtoras de conhecimento científico e tradicional.</span>
+          </div>
+        </div>
+
+        <!-- Banner de Conscientizacao -->
+        <div class="awareness-banner">
+          <i class="fas fa-hand-holding-heart awareness-icon" aria-hidden="true"></i>
+          <p class="awareness-text">
+            “Conhecer a diversidade indígena é também combater estereótipos e reconhecer direitos, histórias e conhecimentos fundamentais para toda a sociedade.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 6: SABERES TRADICIONAIS -->
+    <section id="saberes-tradicionais" style="background-color: var(--color-sand-light);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Conhecimentos Ancestrais</span>
+          <h2 class="section-title">O que são saberes tradicionais?</h2>
+          <p class="section-description">
+            Saberes tradicionais são o conjunto de conhecimentos, práticas, inovações e formas de compreender o mundo desenvolvidos e continuamente aperfeiçoados por comunidades ao longo de séculos em estreita relação com seus territórios.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card-info">
+            <div class="card-icon-wrapper"><i class="fas fa-plant-wilt" aria-hidden="true"></i></div>
+            <h3 class="card-title">Conhecimento sobre plantas</h3>
+            <p class="card-text">
+              Profunda taxonomia botânica local, identificação de espécies medicinais, alimentícias, fibras e princípios ativos vegetais.
+            </p>
+          </article>
+
+          <article class="card-info">
+            <div class="card-icon-wrapper"><i class="fas fa-tree" aria-hidden="true"></i></div>
+            <h3 class="card-title">Manejo da floresta</h3>
+            <p class="card-text">
+              Práticas de rotação e catação seletiva que promovem a regeneração da vegetação nativa e mantêm a biodiversidade das florestas.
+            </p>
+          </article>
+
+          <article class="card-info">
+            <div class="card-icon-wrapper"><i class="fas fa-wheat-awn" aria-hidden="true"></i></div>
+            <h3 class="card-title">Agricultura tradicional</h3>
+            <p class="card-text">
+              Sistemas de cultivo diversificados (roças agrodiversas), conservação de sementes crioulas e preparo biológico do solo.
+            </p>
+          </article>
+
+          <article class="card-info">
+            <div class="card-icon-wrapper"><i class="fas fa-paw" aria-hidden="true"></i></div>
+            <h3 class="card-title">Conhecimento sobre animais</h3>
+            <p class="card-text">
+              Observação dos hábitos, épocas de reprodução e rotas migratórias da fauna local para evitar a sobrexploração de espécies.
+            </p>
+          </article>
+
+          <article class="card-info">
+            <div class="card-icon-wrapper"><i class="fas fa-droplet" aria-hidden="true"></i></div>
+            <h3 class="card-title">Conservação da Água</h3>
+            <p class="card-text">
+              Proteção sistemática de nascentes, margens de rios e igarapés, fundamentais para a manutenção dos ciclos hídricos continentais.
+            </p>
+          </article>
+
+          <article class="card-info">
+            <div class="card-icon-wrapper"><i class="fas fa-hands-holding-child" aria-hidden="true"></i></div>
+            <h3 class="card-title">Transmissão intergeracional</h3>
+            <p class="card-text">
+              Aprendizado baseado na vivência comunitária, narrativa oral, participação nas tarefas diárias e respeito aos anciãos.
+            </p>
+          </article>
+        </div>
+
+        <!-- Fotografia Integrada -->
+        <div style="margin-top: 48px; border-radius: var(--radius-lg); overflow: hidden; position: relative;">
+          <img src="assets/images/traditional_knowledge.jpg" alt="Anciã indígena transmitindo conhecimentos sobre sementes nativas e plantas medicinais para uma criança" loading="lazy" style="width: 100%; height: 380px; object-fit: cover;">
+          <div class="image-caption-overlay">
+            <p>Transmissão comunitária entre gerações</p>
+            <span>Fotografia documental | O aprendizado prático e contínuo no cuidado com sementes e botânica nativa.</span>
+          </div>
+        </div>
+
+        <!-- Aviso de Responsabilidade / Nao Exploracao -->
+        <div class="warning-banner">
+          <i class="fas fa-triangle-exclamation warning-icon" aria-hidden="true"></i>
+          <div class="warning-content">
+            <h4>Aviso sobre Ética e Proteção de Direitos</h4>
+            <p>
+              Os saberes tradicionais não devem ser tratados como um mero catálogo de recursos disponíveis para exploração comercial sem consentimento. Eles estão indissociavelmente ligados a povos, territórios, direitos socioculturais, autonomia e proteção do patrimônio imaterial.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 7: SABERES TRADICIONAIS E SUSTENTABILIDADE -->
+    <section id="sustentabilidade">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Modelo Interativo</span>
+          <h2 class="section-title">Como os saberes tradicionais promovem a sustentabilidade?</h2>
+          <p class="section-description">
+            A sustentabilidade em territórios indígenas decorre de uma relação de reciprocidade e responsabilidade contínua com a natureza. Clique nas etapas do diagrama abaixo para explorar a dinâmica:
+          </p>
+        </div>
+
+        <!-- Diagrama Visual Interativo de Fluxo -->
+        <div class="flowchart-container">
+          <div class="flowchart-steps">
+            <div class="flow-step active" data-step="step1" tabindex="0" role="button" aria-label="Etapa 1: Conhecimento do Território">
+              <div class="flow-step-num">Etapa 01</div>
+              <div class="flow-step-icon"><i class="fas fa-eye" aria-hidden="true"></i></div>
+              <div class="flow-step-title">Conhecimento do Território</div>
+            </div>
+
+            <i class="fas fa-chevron-right flow-arrow" aria-hidden="true"></i>
+
+            <div class="flow-step" data-step="step2" tabindex="0" role="button" aria-label="Etapa 2: Uso Responsável">
+              <div class="flow-step-num">Etapa 02</div>
+              <div class="flow-step-icon"><i class="fas fa-hand-holding-hand" aria-hidden="true"></i></div>
+              <div class="flow-step-title">Uso Responsável</div>
+            </div>
+
+            <i class="fas fa-chevron-right flow-arrow" aria-hidden="true"></i>
+
+            <div class="flow-step" data-step="step3" tabindex="0" role="button" aria-label="Etapa 3: Preservação da Biodiversidade">
+              <div class="flow-step-num">Etapa 03</div>
+              <div class="flow-step-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+              <div class="flow-step-title">Preservação da Biodiversidade</div>
+            </div>
+
+            <i class="fas fa-chevron-right flow-arrow" aria-hidden="true"></i>
+
+            <div class="flow-step" data-step="step4" tabindex="0" role="button" aria-label="Etapa 4: Fortalecimento Comunitário">
+              <div class="flow-step-num">Etapa 04</div>
+              <div class="flow-step-icon"><i class="fas fa-people-group" aria-hidden="true"></i></div>
+              <div class="flow-step-title">Fortalecimento Comunitário</div>
+            </div>
+
+            <i class="fas fa-chevron-right flow-arrow" aria-hidden="true"></i>
+
+            <div class="flow-step" data-step="step5" tabindex="0" role="button" aria-label="Etapa 5: Sustentabilidade">
+              <div class="flow-step-num">Etapa 05</div>
+              <div class="flow-step-icon"><i class="fas fa-earth-americas" aria-hidden="true"></i></div>
+              <div class="flow-step-title">Sustentabilidade Global</div>
+            </div>
+          </div>
+
+          <div class="flow-detail-box" id="flow-detail-box">
+            <h4 id="flow-detail-title">1. Conhecimento Profundo do Território</h4>
+            <p id="flow-detail-text">
+              Compreensão detalhada transmitida ao longo de gerações sobre ciclos fenológicos, plantas medicinais, migração de fauna e bacias hidrográficas locais.
+            </p>
+          </div>
+        </div>
+
+        <!-- Fotografia Integrada Agrofloresta -->
+        <div style="margin-top: 24px; border-radius: var(--radius-lg); overflow: hidden; position: relative;">
+          <img src="assets/images/sustainable_agroforestry.jpg" alt="Família indígena trabalhando harmoniosamente em área de roça tradicional e agrofloresta sustentável" loading="lazy" style="width: 100%; height: 380px; object-fit: cover;">
+          <div class="image-caption-overlay">
+            <p>Agrofloresta e roça tradicional agrodiversa</p>
+            <span>Fotografia documental | Produção agrícola sem veneno e integrada ao dossel da floresta.</span>
+          </div>
+        </div>
+
+        <!-- Cards Tematicos da Relacao -->
+        <div class="grid-3" style="margin-top: 48px;">
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-seedling" style="color: var(--color-emerald); margin-right: 8px;" aria-hidden="true"></i>Biodiversidade</h3>
+            <p class="card-text">O manejo diversificado introduz variação genética e protege ecossistemas de monoculturas destrutivas.</p>
+          </article>
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-cloud-sun-rain" style="color: var(--color-emerald); margin-right: 8px;" aria-hidden="true"></i>Adaptação Climática</h3>
+            <p class="card-text">Sistemas tradicionais possuem resiliência comprovada frente a variações térmicas e períodos de seca extrema.</p>
+          </article>
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-water" style="color: var(--color-emerald); margin-right: 8px;" aria-hidden="true"></i>Recursos Hídricos</h3>
+            <p class="card-text">A manutenção da cobertura vegetal nativa assegura o fluxo regular dos rios e a recarga dos aquíferos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 8: POVOS INDÍGENAS E MEIO AMBIENTE -->
+    <section id="meio-ambiente" style="background-color: var(--color-sand-light);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Conservação Ambiental</span>
+          <h2 class="section-title">Territórios indígenas e conservação ambiental</h2>
+          <p class="section-description">
+            Evidências científicas e estatísticas oficiais demonstram que Terras Indígenas demarcadas e protegidas são as barreiras mais eficazes contra o desmatamento no Brasil. Clique nos ecossistemas abaixo para saber mais:
+          </p>
+        </div>
+
+        <!-- Explorador Interativo de Ecossistemas -->
+        <div class="ecosystem-tabs">
+          <button class="eco-tab-btn active" data-tab="tab-florestas"><i class="fas fa-tree" aria-hidden="true"></i> Florestas</button>
+          <button class="eco-tab-btn" data-tab="tab-rios"><i class="fas fa-water" aria-hidden="true"></i> Rios e Nascentes</button>
+          <button class="eco-tab-btn" data-tab="tab-solo"><i class="fas fa-mountain" aria-hidden="true"></i> Solo e Vegetação</button>
+          <button class="eco-tab-btn" data-tab="tab-biodiversidade"><i class="fas fa-bugs" aria-hidden="true"></i> Biodiversidade</button>
+          <button class="eco-tab-btn" data-tab="tab-clima"><i class="fas fa-cloud-sun" aria-hidden="true"></i> Regulação Climática</button>
+        </div>
+
+        <div id="tab-florestas" class="eco-tab-content active">
+          <div>
+            <h3 class="card-title">Preservação Florestal Contínua</h3>
+            <p class="card-text">
+              Mais de 80% da área das Terras Indígenas na Amazônia é composta por florestas nativas altamente conservadas. A presença das comunidades impede o avanço da grilagem e do desmatamento ilegal.
+            </p>
+          </div>
+          <img src="assets/images/biodiversity_conservation.jpg" alt="Dossel denso de floresta tropical nativa preservada com arara e rio límpido" style="border-radius: var(--radius-md); height: 260px; object-fit: cover;">
+        </div>
+
+        <div id="tab-rios" class="eco-tab-content">
+          <div>
+            <h3 class="card-title">Proteção dos Recursos Hídricos</h3>
+            <p class="card-text">
+              As bacias hidrográficas protegidas em Terras Indígenas fornecem água limpa para milhões de pessoas e evitam o assoreamento dos grandes rios brasileiros como o Xingu, Tapajós e Solimões.
+            </p>
+          </div>
+          <img src="assets/images/hero_rainforest.jpg" alt="Rio caudaloso serpenteando floresta nativa preservada" style="border-radius: var(--radius-md); height: 260px; object-fit: cover;">
+        </div>
+
+        <div id="tab-solo" class="eco-tab-content">
+          <div>
+            <h3 class="card-title">Enriquecimento e Conservação do Solo</h3>
+            <p class="card-text">
+              Técnicas milenares como a formação da "Terra Preta de Índio" demonstram a capacidade histórica dos povos indígenas de criar solos altamente férteis e com grande capacidade de estocar carbono.
+            </p>
+          </div>
+          <img src="assets/images/sustainable_agroforestry.jpg" alt="Solo fértil sendo trabalhado em área de cultivo agrodiverso" style="border-radius: var(--radius-md); height: 260px; object-fit: cover;">
+        </div>
+
+        <div id="tab-biodiversidade" class="eco-tab-content">
+          <div>
+            <h3 class="card-title">Refúgio da Fauna e Flora Nativas</h3>
+            <p class="card-text">
+              Terras Indígenas funcionam como ilhas de biodiversidade, garantindo o habitat de espécies ameaçadas de extinção como a ariranha, o jaguar e diversas plantas endêmicas.
+            </p>
+          </div>
+          <img src="assets/images/biodiversity_conservation.jpg" alt="Biodiversidade brasileira com fauna e flora preservadas" style="border-radius: var(--radius-md); height: 260px; object-fit: cover;">
+        </div>
+
+        <div id="tab-clima" class="eco-tab-content">
+          <div>
+            <h3 class="card-title">Rios Voadores e Estoque de Carbono</h3>
+            <p class="card-text">
+              As florestas preservadas em territórios indígenas evapotranspiram bilhões de litros de água diariamente, abastecendo a chuva do Centro-Sul do Brasil e estocando gigatoneladas de CO₂.
+            </p>
+          </div>
+          <img src="assets/images/hero_indigenous_leader.jpg" alt="Nuvem sobre a floresta ao entardecer" style="border-radius: var(--radius-md); height: 260px; object-fit: cover;">
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 9: MUDANÇAS CLIMÁTICAS -->
+    <section id="mudancas-climaticas">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Desafios Globais</span>
+          <h2 class="section-title">Conhecimentos tradicionais diante das mudanças climáticas</h2>
+          <p class="section-description">
+            As alterações climáticas globais afetam diretamente os ecossistemas e a vida das populações humanas. O diálogo entre a ciência acadêmica e os conhecimentos locais é indispensável para construir soluções de resiliência.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-temperature-arrow-up" style="color: var(--color-earth-ochre); margin-right: 8px;" aria-hidden="true"></i>Monitoramento de Sinais Naturais</h3>
+            <p class="card-text">
+              Observadores indígenas identificam antecipadamente alterações nos padrões de ventos, floradas e secas de rios, fornecendo dados qualitativos valiosos para estudos climáticos.
+            </p>
+          </article>
+
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-bridge" style="color: var(--color-emerald); margin-right: 8px;" aria-hidden="true"></i>Complementaridade Científica</h3>
+            <p class="card-text">
+              Modelos de satélite (como INPE e MapBiomas) e conhecimentos ecológicos locais se complementam sem sobrefaturamento nem pseudociência, reforçando a governança territorial.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 10: DADOS E GRÁFICOS -->
+    <section id="dados-graficos" style="background-color: var(--color-sand-light);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Evidências e Estatísticas Oficiais</span>
+          <h2 class="section-title">O que os dados mostram?</h2>
+          <p class="section-description">
+            Todas as estatísticas apresentadas nesta seção provêm exclusivamente de instituições oficiais e relatórios científicos auditados (IBGE, FUNAI, MapBiomas e INPE/PRODES).
+          </p>
+        </div>
+
+        <!-- Filtro Geral de Período para o Gráfico Temporal -->
+        <div style="display: flex; justify-content: center; align-items: center; gap: 12px; margin-bottom: 24px;">
+          <span style="font-weight: 600; font-size: 0.9rem; color: var(--color-text-muted);">Filtrar Período Temporal:</span>
+          <div class="chart-period-filter">
+            <button class="btn-filter-period" data-period="2010">2010</button>
+            <button class="btn-filter-period" data-period="2015">2015</button>
+            <button class="btn-filter-period" data-period="2020">2020</button>
+            <button class="btn-filter-period active" data-period="2025">2025/Atual</button>
+          </div>
+        </div>
+
+        <div class="charts-grid">
+          <!-- Gráfico 1: População -->
+          <article class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-area">
+                <h3>Gráfico 1 — População Indígena no Brasil</h3>
+                <span class="chart-unit-tag">Total: 1.693.535 pessoas (0,83% da população nacional)</span>
+              </div>
+            </div>
+            <div class="chart-canvas-wrapper">
+              <canvas id="chart-population"></canvas>
+            </div>
+            <div class="chart-footer">
+              <span class="source-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Fonte: IBGE Censo 2022</span>
+              <a href="https://censo2022.ibge.gov.br/" target="_blank" rel="noopener noreferrer" class="btn-source-link">Ver fonte oficial <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <!-- Gráfico 2: Diversidade Linguística -->
+          <article class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-area">
+                <h3>Gráfico 2 — Diversidade Linguística Indígena</h3>
+                <span class="chart-unit-tag">274+ línguas vivas e 305+ povos distintos</span>
+              </div>
+            </div>
+            <div class="chart-canvas-wrapper">
+              <canvas id="chart-diversity"></canvas>
+            </div>
+            <div class="chart-footer">
+              <span class="source-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Fonte: IBGE / IPHAN</span>
+              <a href="https://www.gov.br/iphan" target="_blank" rel="noopener noreferrer" class="btn-source-link">Ver fonte oficial <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <!-- Gráfico 3: Territórios -->
+          <article class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-area">
+                <h3>Gráfico 3 — Extensão das Terras Indígenas (TIs)</h3>
+                <span class="chart-unit-tag">13,8% do território nacional (~117,8 milhões de ha)</span>
+              </div>
+            </div>
+            <div class="chart-canvas-wrapper">
+              <canvas id="chart-territories"></canvas>
+            </div>
+            <div class="chart-footer">
+              <span class="source-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Fonte: FUNAI / MPI</span>
+              <a href="https://www.gov.br/funai" target="_blank" rel="noopener noreferrer" class="btn-source-link">Ver fonte oficial <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <!-- Gráfico 4: Desmatamento comparativo -->
+          <article class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-area">
+                <h3>Gráfico 4 — Perda de Vegetação Nativa (1985–2020)</h3>
+                <span class="chart-unit-tag">Comparativo entre categorias de uso da terra</span>
+              </div>
+            </div>
+            <div class="chart-canvas-wrapper">
+              <canvas id="chart-deforestation"></canvas>
+            </div>
+            <div class="chart-footer">
+              <span class="source-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Fonte: MapBiomas Coleção 8</span>
+              <a href="https://brasil.mapbiomas.org/" target="_blank" rel="noopener noreferrer" class="btn-source-link">Ver fonte oficial <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <!-- Gráfico 5: Cobertura Florestal -->
+          <article class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-area">
+                <h3>Gráfico 5 — Cobertura por Vegetação Nativa Preservada</h3>
+                <span class="chart-unit-tag">Percentual mantido em estado natural</span>
+              </div>
+            </div>
+            <div class="chart-canvas-wrapper">
+              <canvas id="chart-forest-cover"></canvas>
+            </div>
+            <div class="chart-footer">
+              <span class="source-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Fonte: MapBiomas / MMA</span>
+              <a href="https://brasil.mapbiomas.org/" target="_blank" rel="noopener noreferrer" class="btn-source-link">Ver fonte oficial <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <!-- Gráfico 6: Linha do tempo -->
+          <article class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-area">
+                <h3>Gráfico 6 — Evolução Temporal do Desmatamento</h3>
+                <span class="chart-unit-tag">Amazônia Legal (km² / ano) — 2015 a 2023</span>
+              </div>
+            </div>
+            <div class="chart-canvas-wrapper">
+              <canvas id="chart-timeline"></canvas>
+            </div>
+            <div class="chart-footer">
+              <span class="source-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Fonte: INPE / PRODES</span>
+              <a href="https://terrabrasilis.dpi.inpe.br/" target="_blank" rel="noopener noreferrer" class="btn-source-link">Ver fonte oficial <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 11: MAPA INTERATIVO -->
+    <section id="mapa-interativo">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Geolocalização e Biomas</span>
+          <h2 class="section-title">Territórios e diversidade no Brasil</h2>
+          <p class="section-description">
+            Navegue pelo mapa oficial abaixo para identificar a localização de biomas e Terras Indígenas públicas representativas. Clique nos pontos para consultar informações demográficas e geográficas consolidadas.
+          </p>
+        </div>
+
+        <div class="map-section-wrapper">
+          <div class="map-layout">
+            <div id="brazil-map" aria-label="Mapa interativo do Brasil com marcadores de Terras Indígenas"></div>
+            <div class="map-sidebar" id="map-info-panel">
+              <h3 class="map-sidebar-title"><i class="fas fa-circle-info" style="color: var(--color-emerald); margin-right: 8px;" aria-hidden="true"></i>Painel Informativo</h3>
+              <p class="map-info-placeholder">
+                Clique em um marcador no mapa para visualizar detalhes públicos sobre a Terra Indígena, estado, bioma e povos residentes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 12: MITOS E VERDADES -->
+    <section id="mitos-verdades" style="background-color: var(--color-sand-light);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Conscientização Crítica</span>
+          <h2 class="section-title">Mitos e verdades sobre os povos indígenas</h2>
+          <p class="section-description">
+            Desconstruir estereótipos é fundamental para combater o preconceito e garantir direitos. Clique nos cards abaixo para revelar a verdade fundamentada:
+          </p>
+        </div>
+
+        <div class="myth-cards-grid">
+          <!-- Card 1 -->
+          <div class="myth-card" tabindex="0" role="button" aria-label="Card Mito 1: Todos os povos indígenas possuem a mesma cultura. Clique para ver a verdade.">
+            <div class="myth-card-inner">
+              <div class="myth-card-front">
+                <span class="myth-badge">MITO</span>
+                <h3 class="myth-text">“Todos os povos indígenas possuem a mesma cultura e modo de vida.”</h3>
+                <span class="flip-hint"><i class="fas fa-rotate" aria-hidden="true"></i> Clique para revelar a verdade</span>
+              </div>
+              <div class="myth-card-back">
+                <span class="truth-badge">VERDADE</span>
+                <p class="truth-text">
+                  Existem mais de 305 povos indígenas distintos no Brasil, cada um com línguas, histórias, costumes, cosmologias e formas de organização social próprias.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="myth-card" tabindex="0" role="button" aria-label="Card Mito 2: Os conhecimentos pertencem ao passado. Clique para ver a verdade.">
+            <div class="myth-card-inner">
+              <div class="myth-card-front">
+                <span class="myth-badge">MITO</span>
+                <h3 class="myth-text">“Os conhecimentos indígenas pertencem exclusivamente ao passado.”</h3>
+                <span class="flip-hint"><i class="fas fa-rotate" aria-hidden="true"></i> Clique para revelar a verdade</span>
+              </div>
+              <div class="myth-card-back">
+                <span class="truth-badge">VERDADE</span>
+                <p class="truth-text">
+                  Os conhecimentos tradicionais continuam vivos, dinâmicos e adaptados aos desafios contemporâneos, sendo essenciais para a conservação florestal e biológica atual.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="myth-card" tabindex="0" role="button" aria-label="Card Mito 3: Indígena não pode usar tecnologia. Clique para ver a verdade.">
+            <div class="myth-card-inner">
+              <div class="myth-card-front">
+                <span class="myth-badge">MITO</span>
+                <h3 class="myth-text">“Ser indígena significa viver da mesma forma que há 500 anos sem usar tecnologia.”</h3>
+                <span class="flip-hint"><i class="fas fa-rotate" aria-hidden="true"></i> Clique para revelar a verdade</span>
+              </div>
+              <div class="myth-card-back">
+                <span class="truth-badge">VERDADE</span>
+                <p class="truth-text">
+                  Povos indígenas são sociedades contemporâneas que incorporam tecnologias digitais, universidade e comunicação sem perder suas identidades e culturas.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 13: POR QUE ISSO IMPORTA? -->
+    <section id="por-que-importa">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Reflexão & Futuro</span>
+          <h2 class="section-title">Por que precisamos falar sobre isso?</h2>
+          <p class="section-description">
+            A valorização dos saberes tradicionais não é apenas uma pauta do passado, mas um imperativo ético, científico e ecológico para o futuro da humanidade.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card-info" style="border-top: 4px solid var(--color-emerald);">
+            <h3 class="card-title">Cultura</h3>
+            <p class="card-text">Preservar memórias, línguas e patrimônios imateriais inestimáveis da diversidade humana.</p>
+          </article>
+
+          <article class="card-info" style="border-top: 4px solid var(--color-earth-ochre);">
+            <h3 class="card-title">Meio Ambiente</h3>
+            <p class="card-text">Valorizar modelos comprovados de proteção dos biomas, biodiversidade e estabilidade climática.</p>
+          </article>
+
+          <article class="card-info" style="border-top: 4px solid var(--color-accent-teal);">
+            <h3 class="card-title">Direitos</h3>
+            <p class="card-text">Reconhecer e respeitar a Constituição Federal de 1988 e os direitos originários dos povos sobre seus territórios.</p>
+          </article>
+
+          <article class="card-info" style="border-top: 4px solid var(--color-forest-deep);">
+            <h3 class="card-title">Futuro</h3>
+            <p class="card-text">Aprender novas perspectivas de coexistência sustentável e harmoniosa entre a sociedade e a natureza.</p>
+          </article>
+        </div>
+
+        <div class="awareness-banner" style="margin-top: 48px; background: linear-gradient(135deg, var(--color-earth-dark), var(--color-earth-warm));">
+          <i class="fas fa-quote-left awareness-icon" aria-hidden="true"></i>
+          <p class="awareness-text">
+            “Sustentabilidade verdadeira também significa respeitar pessoas, culturas, territórios e saberes ancestrais.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 14: COMO VOCÊ PODE AJUDAR? -->
+    <section id="como-ajudar" style="background-color: var(--color-sand-light);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Ação Consciente</span>
+          <h2 class="section-title">Como você pode contribuir?</h2>
+          <p class="section-description">
+            Qualquer cidadão pode adotar atitudes práticas no dia a dia para combater o preconceito e apoiar a causa indígena e ambiental.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-book-reader" style="color: var(--color-emerald);" aria-hidden="true"></i> 1. Buscar Informação Oficial</h3>
+            <p class="card-text">Aprenda sobre a história e os direitos dos povos indígenas em fontes confiáveis como IBGE, FUNAI, MPI e publicações dos próprios povos.</p>
+          </article>
+
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-ban" style="color: #dc2626;" aria-hidden="true"></i> 2. Combater Estereótipos</h3>
+            <p class="card-text">Não compartilhe notícias falsas e corrija comentários preconceituosos que tratam os indígenas de forma pejorativa ou ultrapassada.</p>
+          </article>
+
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-palette" style="color: var(--color-earth-ochre);" aria-hidden="true"></i> 3. Valorizar a Arte e Cultura</h3>
+            <p class="card-text">Consuma livros, cinema, música, literatura e artesanato autenticamente produzidos por artistas e autores indígenas.</p>
+          </article>
+
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-recycle" style="color: var(--color-accent-teal);" aria-hidden="true"></i> 4. Consumo Responsável</h3>
+            <p class="card-text">Reduza o desperdício, economize água, opte por produtos de procedência sustentável e evite bens ligados ao desmatamento ilegal.</p>
+          </article>
+
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-hand-holding-heart" style="color: var(--color-emerald-light);" aria-hidden="true"></i> 5. Apoiar Projetos Confiáveis</h3>
+            <p class="card-text">Apoie iniciativas de reflorestamento, proteção territorial e liderança comunitária geridas com transparência e ética.</p>
+          </article>
+
+          <article class="card-info">
+            <h3 class="card-title"><i class="fas fa-earth-americas" style="color: var(--color-forest-deep);" aria-hidden="true"></i> 6. Respeitar a Autonomia</h3>
+            <p class="card-text">Compreenda que cada povo possui sua forma de decisão e que a voz e o protagonismo devem ser exercidos por eles mesmos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 15: GLOSSÁRIO INTERATIVO -->
+    <section id="glossario">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Terminologia Educativa</span>
+          <h2 class="section-title">Glossário de Conceitos</h2>
+          <p class="section-description">
+            Consulte o significado simples e direto de termos fundamentais para a discussão sobre saberes e meio ambiente:
+          </p>
+        </div>
+
+        <!-- Barra de Busca do Glossario -->
+        <div class="glossary-search-box">
+          <i class="fas fa-search search-icon-pos" aria-hidden="true"></i>
+          <input type="text" id="glossary-search" class="glossary-input" placeholder="Digite para buscar um termo (ex: Biodiversidade, Bioma, Território)..." aria-label="Buscar termo no glossário">
+        </div>
+
+        <div class="glossary-grid" id="glossary-container">
+          <article class="glossary-item">
+            <h3 class="glossary-term"><i class="fas fa-bookmark" aria-hidden="true"></i> Povos Indígenas</h3>
+            <p class="glossary-def">Coletividades humanas descendentes de populações habitantes do território antes da colonização, mantendo identidades e tradições próprias.</p>
+          </article>
+
+          <article class="glossary-item">
+            <h3 class="glossary-term"><i class="fas fa-bookmark" aria-hidden="true"></i> Território</h3>
+            <p class="glossary-def">Espaço geográfico, social e cultural indissociável da vida comunitária, essencial para a subsistência física e espiritual.</p>
+          </article>
+
+          <article class="glossary-item">
+            <h3 class="glossary-term"><i class="fas fa-bookmark" aria-hidden="true"></i> Saberes Tradicionais</h3>
+            <p class="glossary-def">Conhecimentos e práticas acumulados empiricamente ao longo de gerações em harmonia com o ambiente local.</p>
+          </article>
+
+          <article class="glossary-item">
+            <h3 class="glossary-term"><i class="fas fa-bookmark" aria-hidden="true"></i> Biodiversidade</h3>
+            <p class="glossary-def">Variedade de formas de vida, espécies de plantas, animais, micro-organismos e ecossistemas de um determinado bioma.</p>
+          </article>
+
+          <article class="glossary-item">
+            <h3 class="glossary-term"><i class="fas fa-bookmark" aria-hidden="true"></i> Sustentabilidade</h3>
+            <p class="glossary-def">Capacidade de satisfazer as necessidades do presente sem comprometer a capacidade das gerações futuras de atenderem às suas.</p>
+          </article>
+
+          <article class="glossary-item">
+            <h3 class="glossary-term"><i class="fas fa-bookmark" aria-hidden="true"></i> Bioma</h3>
+            <p class="glossary-def">Conjunto de ecossistemas continentais com vegetação, clima e fauna semelhantes (ex: Amazônia, Cerrado, Mata Atlântica).</p>
+          </article>
+
+          <article class="glossary-item">
+            <h3 class="glossary-term"><i class="fas fa-bookmark" aria-hidden="true"></i> Conservação</h3>
+            <p class="glossary-def">Uso racional e proteção continuada dos recursos naturais para garantir sua renovabilidade e permanência.</p>
+          </article>
+
+          <article class="glossary-item">
+            <h3 class="glossary-term"><i class="fas fa-bookmark" aria-hidden="true"></i> Mudanças Climáticas</h3>
+            <p class="glossary-def">Alterações de longo prazo nas temperaturas e padrões climáticos globais impulsionadas principalmente por atividades humanas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 16: FONTES E REFERÊNCIAS OFICIAIS -->
+    <section id="fontes" style="background-color: var(--color-sand-light);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Transparência Acadêmica</span>
+          <h2 class="section-title">Fontes e referências oficiais</h2>
+          <p class="section-description">
+            Todas as estatísticas, dados demográficos e mapas utilizados nesta plataforma provêm das seguintes instituições oficiais brasileiras e internacionais:
+          </p>
+        </div>
+
+        <div class="sources-list">
+          <div class="source-item">
+            <div>
+              <h3 class="source-org">IBGE — Instituto Brasileiro de Geografia e Estatística</h3>
+              <p class="source-desc">Censo Demográfico 2022 (Primeiros Resultados e População Indígena)</p>
+              <span class="source-date">Consulta realizada em: Agosto de 2026</span>
+            </div>
+            <a href="https://censo2022.ibge.gov.br/" target="_blank" rel="noopener noreferrer" class="btn-source-link">Acessar <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          </div>
+
+          <div class="source-item">
+            <div>
+              <h3 class="source-org">FUNAI — Fundação Nacional dos Povos Indígenas</h3>
+              <p class="source-desc">Dados oficiais de Terras Indígenas e demarcações no Brasil</p>
+              <span class="source-date">Consulta realizada em: Agosto de 2026</span>
+            </div>
+            <a href="https://www.gov.br/funai" target="_blank" rel="noopener noreferrer" class="btn-source-link">Acessar <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          </div>
+
+          <div class="source-item">
+            <div>
+              <h3 class="source-org">MapBiomas Brasil</h3>
+              <p class="source-desc">Mapeamento Anual do Cobertura e Uso da Terra no Brasil (Coleção 8)</p>
+              <span class="source-date">Consulta realizada em: Agosto de 2026</span>
+            </div>
+            <a href="https://brasil.mapbiomas.org/" target="_blank" rel="noopener noreferrer" class="btn-source-link">Acessar <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          </div>
+
+          <div class="source-item">
+            <div>
+              <h3 class="source-org">INPE — Programa PRODES</h3>
+              <p class="source-desc">Monitoramento do Desmatamento da Floresta Amazônica Brasileira por Satélite</p>
+              <span class="source-date">Consulta realizada em: Agosto de 2026</span>
+            </div>
+            <a href="https://terrabrasilis.dpi.inpe.br/" target="_blank" rel="noopener noreferrer" class="btn-source-link">Acessar <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          </div>
+
+          <div class="source-item">
+            <div>
+              <h3 class="source-org">IPHAN — Instituto do Patrimônio Histórico e Artístico Nacional</h3>
+              <p class="source-desc">Inventário Nacional da Diversidade Linguística (INDL)</p>
+              <span class="source-date">Consulta realizada em: Agosto de 2026</span>
+            </div>
+            <a href="https://www.gov.br/iphan" target="_blank" rel="noopener noreferrer" class="btn-source-link">Acessar <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          </div>
+
+          <div class="source-item">
+            <div>
+              <h3 class="source-org">MPI — Ministério dos Povos Indígenas</h3>
+              <p class="source-desc">Relatórios institucionais de proteção territorial e sustentabilidade</p>
+              <span class="source-date">Consulta realizada em: Agosto de 2026</span>
+            </div>
+            <a href="https://www.gov.br/indigenas" target="_blank" rel="noopener noreferrer" class="btn-source-link">Acessar <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       RODAPÉ DO SITE
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Saberes & Sustentabilidade</h3>
+          <p class="footer-tagline">“Conhecimento, cultura, território e futuro.”</p>
+          <p class="footer-notice">
+            Este projeto possui finalidade estritamente educativa e busca valorizar conhecimentos e culturas indígenas por meio de informações baseadas em fontes oficiais confiáveis.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navegação Rápida</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#povos-indigenas">Povos Indígenas</a></li>
+            <li><a href="#saberes-tradicionais">Saberes Tradicionais</a></li>
+            <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Evidências & Ação</h4>
+          <ul class="footer-links">
+            <li><a href="#dados-graficos">Dados e Gráficos</a></li>
+            <li><a href="#mapa-interativo">Mapa Interativo</a></li>
+            <li><a href="#como-ajudar">Como Ajudar</a></li>
+            <li><a href="#fontes">Fontes Oficiais</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Saberes Tradicionais e Sustentabilidade. Conteúdo educativo de domínio público.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botao Voltar ao Topo -->
+  <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo da página">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Scripts Externos (Chart.js & Leaflet.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  
+  <!-- Script Principal -->
+  <script src="js/main.js"></script>
+</body>
+</html>
